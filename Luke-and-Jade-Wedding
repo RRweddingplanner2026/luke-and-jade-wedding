@@ -1,0 +1,186 @@
+index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luke & Jade | Wedding Hub</title>
+<style>
+:root {
+  --pink: #d995a8;
+  --green: #687c62;
+  --cream: #fffaf5;
+  --dark: #394536;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--dark);
+}
+header {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg,#f6e2e5,#e5eddf);
+}
+header h1 {
+  font-size: clamp(38px,7vw,66px);
+  margin: 10px 0;
+  font-weight: normal;
+}
+header p { font-size: 19px; letter-spacing: 2px; }
+nav {
+  background: var(--green);
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 14px;
+}
+main { max-width: 1050px; margin: auto; padding: 25px; }
+section {
+  background: white;
+  margin: 30px 0;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #0000000b;
+}
+h2 {
+  color: var(--green);
+  text-align: center;
+  font-size: 29px;
+  font-weight: normal;
+}
+.subtitle {
+  text-align: center;
+  color: var(--pink);
+  font-style: italic;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+.card {
+  background: #f9f2ef;
+  padding: 22px;
+  border-radius: 10px;
+  text-align: center;
+}
+.placeholder {
+  border: 2px dashed #d9b8bf;
+  padding: 35px 10px;
+  color: #927b7d;
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  background: var(--green);
+  color: white;
+  padding: 30px;
+}
+@media(max-width:600px) {
+ nav a { display:inline-block; margin:6px; }
+ section { padding:22px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<p>TOGETHER WITH LOVE</p>
+<h1>Luke & Jade</h1>
+<p>OUR WEDDING HUB</p>
+</header>
+
+<nav>
+<a href="#welcome">Welcome</a>
+<a href="#details">Wedding Details</a>
+<a href="#ceremony">Ceremony</a>
+<a href="#photos">Photo List</a>
+<a href="#decor">Decorations</a>
+</nav>
+
+<main>
+
+<section id="welcome">
+<h2>Welcome to Our Wedding Hub</h2>
+<p class="subtitle">Everything we need to celebrate Luke & Jade!</p>
+<p>This is our special place to keep all wedding plans, pictures, schedules, layouts, and important details together in one convenient location.</p>
+</section>
+
+<section id="details">
+<h2>Wedding Details</h2>
+<div class="card-grid">
+<div class="card"><h3>Wedding Date</h3><p>Add date here</p></div>
+<div class="card"><h3>Ceremony Location</h3><p>Add location here</p></div>
+<div class="card"><h3>Reception</h3><p>Add reception details here</p></div>
+</div>
+</section>
+
+<section id="ceremony">
+<h2>Ceremony Order</h2>
+<p class="subtitle">The order of our special day</p>
+<ol>
+<li>Guest Seating</li>
+<li>Wedding Party Processional</li>
+<li>Bride's Entrance</li>
+<li>Welcome and Opening</li>
+<li>Wedding Vows</li>
+<li>Exchange of Rings</li>
+<li>Pronouncement of Marriage</li>
+<li>First Kiss</li>
+<li>Recessional</li>
+</ol>
+<p><em>Edit this list to match the final ceremony plan.</em></p>
+</section>
+
+<section id="photos">
+<h2>Wedding Photo Checklist</h2>
+<p class="subtitle">Capturing all the special moments</p>
+<ul>
+<li>☐ Bride getting ready</li>
+<li>☐ Groom getting ready</li>
+<li>☐ Bride and groom portraits</li>
+<li>☐ Wedding party photos</li>
+<li>☐ Family portraits</li>
+<li>☐ Ceremony details</li>
+<li>☐ First kiss</li>
+<li>☐ Cake cutting</li>
+<li>☐ Reception celebrations</li>
+</ul>
+<div class="placeholder">Add your wedding photo checklist image here</div>
+</section>
+
+<section id="decor">
+<h2>Decorations & Layouts</h2>
+<p class="subtitle">Every detail makes the day special</p>
+<div class="card-grid">
+<div class="card"><h3>Bride's Cake Table</h3><div class="placeholder">Add cake table layout</div></div>
+<div class="card"><h3>Reception Decor</h3><div class="placeholder">Add reception layout</div></div>
+<div class="card"><h3>Other Details</h3><div class="placeholder">Add decoration ideas</div></div>
+</div>
+</section>
+
+<section>
+<h2>Important Notes</h2>
+<p>Add reminders, vendor information, assignments, and anything else everyone needs to know.</p>
+</section>
+
+</main>
+
+<footer>
+<p>Luke & Jade</p>
+<p>Made with love ♡</p>
+</footer>
+
+</body>
+</html>
+
+
+
